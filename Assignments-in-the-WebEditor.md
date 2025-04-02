@@ -53,6 +53,9 @@ Terms are a combination of logical operators and label references.
 
 ### Types of Terms:
 1. Label Reference (e.g. Encryption.Encrypted): Evaluates to true if the referenced label arrived on one of the input pins referenced in the assignment. Otherwise evaluates to false.
+
 2. !(Term) - Not-Operator (e.g. !Encryption.Encrypted): Inverts the value of the referenced term.
+
 3. (Term) && (Term) - And-Operator (e.g. Location.NonEU && !Encryption.Encrypted): Logical And operation
+
 4. (Term) || (Term) - Or-Operator (e.g. Location.EU || (Location.NonEU && !Encryption.Encrypted)): Logical Or operation
