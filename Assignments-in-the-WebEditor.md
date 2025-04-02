@@ -59,3 +59,7 @@ Terms are a combination of logical operators and label references.
 3. (Term) && (Term) - And-Operator (e.g. Location.NonEU && !Encryption.Encrypted): Logical And operation
 
 4. (Term) || (Term) - Or-Operator (e.g. Location.EU || (Location.NonEU && !Encryption.Encrypted)): Logical Or operation
+
+# Control Flows
+
+It is possible to create classic assignments without any referenced labels (e.g. assign if true from data) to preserve control flows when working with our data flow analysis tool. (Even though the webeditor will flag that as an error, the converter is able to handle it)
